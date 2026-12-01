@@ -7,6 +7,8 @@ CySA+-certified cybersecurity professional with Tier 2 enterprise IT support exp
 
 I currently work as a Senior Support Specialist II supporting remote enterprise environments while completing a Master of Science in Cybersecurity and Information Assurance at Western Governors University.
 
+In my paid Tier 2 role at OneSupport, I perform daily production Mimecast email-security triage: reviewing suspicious-email alerts and held messages, assessing true versus false positives, deciding whether to release messages or maintain the hold, and identifying cases that require further review.
+
 My professional experience includes recognizing suspicious activity, investigating within authorized support responsibilities, performing account-security and containment actions, documenting incidents, and coordinating with Information Security teams.
 
 This portfolio demonstrates that professional experience alongside completed security operations simulations, academic cybersecurity projects, and authorized technical labs.
@@ -29,6 +31,7 @@ This portfolio demonstrates that professional experience alongside completed sec
 
 **Credentials**
 - CompTIA CySA+
+- CompTIA PenTest+
 - ISC2 Certified in Cybersecurity (CC)
 - B.S. Information Technology and Networking — Cybersecurity Focus, Summa Cum Laude
 - M.S. Cybersecurity and Information Assurance — In Progress
@@ -204,6 +207,7 @@ The table below links important security competencies directly to the profession
 # Certifications and Security Training
 
 - CompTIA CySA+
+- CompTIA PenTest+
 - ISC2 Certified in Cybersecurity (CC)
 - Splunk Fundamentals
 - AWS Security Fundamentals
